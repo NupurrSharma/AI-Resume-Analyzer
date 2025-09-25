@@ -1,0 +1,22 @@
+streamlit
+sentence-transformers
+torch
+scikit-learn
+matplotlib
+PyMuPDF
+docx2txt
+wordcloud
+pandas
+rake-nltk
+ nltk
+yake
+textract
+pdfplumber
+ pdfminer.six
+ sentence-transformers
+ torch
+ wordcloud
+ matplotlib
+ FPDF
+ keybert
+ PyPDF2
